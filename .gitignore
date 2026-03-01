@@ -1,0 +1,4 @@
+.vscode/
+.vscode-test.mjs
+.vscode-test/
+*.json
